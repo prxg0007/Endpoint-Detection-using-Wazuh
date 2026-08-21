@@ -232,27 +232,23 @@ The MITRE ATT\&CK dashboard (aggregated over 24h) additionally surfaced tactic c
 
 
 
-\## Detection Evidence
+\
 
 
 
-| Screenshot | Description |
+## Detection Evidence
 
-|---|---|
+### FIM: Real-time file lifecycle events (add / modify / delete)
+![FIM Discover Events](screenshots/fim-discover-events.png)
 
-| `screenshots/sysmon-mitre-detection.png` | Expanded Discover log showing Rule 92066, MITRE T1059.001 mapping, full command line and parent process chain |
+### Agent overview — FIM recent events + MITRE ATT&CK top tactics
+![Agent Overview - FIM Recent Events](screenshots/agent-overview-fim.png)
 
-| `screenshots/fim-discover-events.png` | Discover view filtered on `rule.groups: syscheck`, showing the 3 FIM lifecycle events (add/modify/delete) with hash and permission metadata |
+### Sysmon detection mapped to MITRE ATT&CK (T1059.001 — PowerShell)
+![Sysmon MITRE-Mapped Detection](screenshots/sysmon-mitre-detection.png)
 
-| `screenshots/agent-overview-fim.png` | Agent summary page (`windows-victim`) showing FIM recent events table and MITRE ATT\&CK top tactics panel |
-
-| `screenshots/mitre-attack-dashboard.png` | MITRE ATT\&CK module dashboard — tactic/technique breakdown for the agent over 24h |
-
-
-
-\*(Add the four screenshots to a `/screenshots` folder in the repo and rename them to match the table above, or update the paths to match your actual filenames.)\*
-
-
+### MITRE ATT&CK dashboard — tactic/technique breakdown
+![MITRE ATT&CK Dashboard](screenshots/mitre-attack-dashboard.png)
 
 \---
 
